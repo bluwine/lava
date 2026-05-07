@@ -17,6 +17,7 @@ mkdir -p \
   "$TARGET_DIR/4-Archive"
 
 rm -rf "$SOURCE_DIR/.git"
+rm -f "$SOURCE_DIR/.gitignore"
 rm -f "$SCRIPT_PATH"
 
 echo "Lava erupted at: $TARGET_DIR"
