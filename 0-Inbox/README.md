@@ -7,9 +7,7 @@ Lava is a small Obsidian vault starter for creating a Calm-style vault without r
 Clone the vault template where you want the vault to live:
 
 ```bash
-git clone https://github.com/bluwine/lava.git
-cd lava
-./erupt.sh
+git clone https://github.com/bluwine/lava.git && bash ./lava/erupt.sh
 ```
 
 After `erupt.sh` runs, the directory is ready to open as an Obsidian vault. The script creates the expected folder hierarchy, removes the Git history from the cloned template, and deletes itself.

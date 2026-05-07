@@ -3,7 +3,7 @@ set -euo pipefail
 
 SCRIPT_PATH="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)/$(basename -- "${BASH_SOURCE[0]}")"
 SOURCE_DIR="$(dirname -- "$SCRIPT_PATH")"
-TARGET_DIR="${1:-$PWD}"
+TARGET_DIR="${1:-$SOURCE_DIR}"
 
 mkdir -p "$TARGET_DIR"
 TARGET_DIR="$(cd -- "$TARGET_DIR" && pwd)"
