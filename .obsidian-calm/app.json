@@ -1,0 +1,13 @@
+{
+  "defaultViewMode": "preview",
+  "tabSize": 2,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "0-Inbox",
+  "attachmentFolderPath": "3-Resources/Attachments",
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": false,
+  "deleteUnlinkedAttachments": "ask",
+  "trashOption": "local",
+  "uriCallbacks": true,
+  "promptDelete": false
+}
